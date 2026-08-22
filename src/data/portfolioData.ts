@@ -52,16 +52,16 @@ export const aboutMe = {
   email: "naszifnaaz@gmail.com",
   location: "Bengaluru, India",
   summary:
-    "Full-stack web developer with 3 years of experience building production-ready applications using the MERN stack. Proficient in modern frameworks like Next.js and TypeScript , with a strong focus on AI integration and end-to-end feature delivery.",
+    "Full-stack web developer with 4+ years of experience building production-ready applications using the MERN stack. Proficient in modern frameworks like Next.js and TypeScript , with a strong focus on AI integration and end-to-end feature delivery.",
   funFacts: [
     {
       icon: "code",
-      title: "3 Years",
+      title: "4+ Years",
       description: "Building production web apps",
     },
     {
       icon: "zap",
-      title: "MERN + Next.js",
+      title: "MERN + MEAN",
       description: "Full-stack expertise",
     },
     {
@@ -89,6 +89,12 @@ export const skills: Skill[] = [
     icon: "https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/react.png",
     category: "frontend",
     proficiency: "Expert",
+  },
+  {
+    name: "Angular",
+    icon: "https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/angular.png",
+    category: "frontend",
+    proficiency: "Advanced",
   },
   {
     name: "Next.js",
@@ -261,7 +267,7 @@ export const experiences: Experience[] = [
     company: "Wissen",
     role: "Software Engineer",
     duration: "May 2025 – Present",
-    description: "Developing high-impact solutions for Flipkart.",
+    description: "Consulting for eCommerce and enterprise clients.",
     details: [],
     stack: [
       "React",
